@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la página y de la vista previa (WhatsApp) -->
+    <title>Proyectico(Beiker y Yeremy)</title>
+    <meta property="og:title" content="Mi Tienda Deportiva" />
+    <!-- Descripción corta y atractiva -->
+    <meta property="og:description" content="Mi Tienda Deportiva >UCLA-DCyT<" />
+    <!-- Imagen que se muestra en WhatsApp (logo o imagen destacada, 800x418 px recomendado) -->
+    <meta property="og:image" content="https://Proyectico(Beiker y Yeremy).vercel.app/resource/logo.png" />
+    <!-- URL del proyecto -->
+    <meta property="og:url" content="https://Proyectico(Beiker y Yeremy)-v01.vercel.app" />
+    <!-- Tipo de contenido -->
+    <meta property="og:type" content="website" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./resource/favicon.jpg">
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="style.css?v251103-1750" />
+</head>
+
+<body>
+    <h3 style="width: 320px;">MI TIENDA DEPORTIVA</h3>
+    <section id="agenda">
+        <div>
+            <button id="agenda_btAgregarProducto">Agregar Producto</button>
+        </div>
+    </section>
+    <section style="font-size: 10px;">
+        <h3>PRODUCTOS REGISTRADOS</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 100px;">Nombre</th>
+                    <th style="width: 80px;">Codigo</th>
+                    <th style="width: 100px;">Precio</th>
+                </tr>
+            </thead>
+            <tbody id="agenda_divProductosRegistrados"> </tbody>
+        </table>
+    </section>
+    <script type="module">
+        import Cl_index from "./dist/Cl_index.js";
+        new Cl_index()
+    </script>
+</body>
+
+</html>
